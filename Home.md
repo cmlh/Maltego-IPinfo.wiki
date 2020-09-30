@@ -4,6 +4,9 @@ All IPInfo endpoints are supported that integrate with [Maltego] entities and in
 1. [ASN](https://ipinfo.io/developers/responses#asn-details)
 1. [IPv4 Address](https://ipinfo.io/developers#ip-address-parameter)
 
+## Unsupported API Endpoint
+1. [Hosted Domains API](https://github.com/cmlh/Maltego-IPInfo/issues/1)
+
 # Maltego
 ## Installation
 
